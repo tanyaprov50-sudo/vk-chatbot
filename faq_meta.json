@@ -1,0 +1,7 @@
+{
+  "search_mode": "tags_and_partial_match",
+  "language": "ru",
+  "fallback_to_manager": true,
+  "max_results": 3,
+  "min_score": 2
+}
